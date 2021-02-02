@@ -78,11 +78,17 @@ Eftir að ég var búinn að taka mynd af örgjörvanum byrjaði ég að láta v
 ## Myndir
 
 ### Öll talvan sett saman
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/allt.png)
 
 
+### Örgjörvin og kæling
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/cpu%201.png)
 
-### Örgjörvin
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/cpu2.png)
 
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/cpufan1.png)
+
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/cpufan2.png)
 
 
 ### Vinsslu minni
@@ -91,14 +97,42 @@ Eftir að ég var búinn að taka mynd af örgjörvanum byrjaði ég að láta v
 
 ### Nærmynd af móðurborði og tengjum á móður borði
 
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/io.png)
 
+![Þar sem örgjörvinn fer ](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/socket.png)
 
 ### Aflgjafi og tengi þess
 
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/psu1.png)
 
+![Móðurborð og örgjörva rafmagnstengi](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/psuconnect2.png)
+
+![auka rafmagnstengi fyrir ssd disk o.fl](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/psuconnect.png)
 
 ### SSD Diskur
+
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/ssd1.png)
+
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/ssd2.png)
+
+### Kassatengi og viftur
+
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/fanhead.png)
+
+![USB 2.0](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/front%20usb.png)
+
+![Kassatengi fyrir usb og rafmagnstakkann](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/frontpanel.png)
+
+![Vírarnir fyrir kassatengi](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/frontpanelwire.png)
+
+![Hljóð tengi fyrir t.d. heyrnatól](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/hdaudio.png)
+
+![USB 2.0 haus, USB 3.0 haus og hd audio haus](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/usb2.png)
+
+![Pinninn sem fyrsta tengið fyrir ofan tengist í](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/usb2pin.png)
 
 
 
 ### Auka myndir
+
+![](https://github.com/LukasMG/Windows_file/blob/main/T%C3%B6lvusam/bootspeak.png)
