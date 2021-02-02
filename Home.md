@@ -8,6 +8,47 @@ Hér fyrir neðan munn vera tafla sem sýnir frekkar nákvæmar upplýsingar um 
 
 _P.S Röð þeirra íhluta sem verða í þessari töflu samsvarar ekki röðina sem ég tók þá í sundur í alvöru lífi_
 
+Almennar upplýsingar | Nánari upplýsingar
+--- | ---
+**Örgjörvi** | Intel i3 4160
+Kjarnar | 2
+Þræðir | 4
+Tíðni | 3.60 Ghz
+Framleiðslutækni | 22nm
+Afl | 51 w
+--- | ---
+**Móðurborð** | Asrock b85 anniversary edition
+Sökull | LGA 1150
+Minnis rásar | 4
+USB 2.0 | 4
+USB 3.0 | 2
+Wifi | Nei
+Ethernet | Já
+PCIE löng | 1 rás
+PCIE stutt | 5
+--- | ---
+**Vinnsluminni** | Gskill Ripjaws
+Tíðni | 1600 Mhz
+Start | 8 gb
+Fjöldi stanga | 1
+Gerð | DDR3
+--- | ---
+**Aflgjafi** | Power LC 420H-12
+Gerð | ATX
+Afl | 350 w
+Móðurborðar Tengi | 20 + 4 pin
+Örgjörva tengi | 4 pin
+Sata rengi | Já
+Molex Tengi | Já
+Þyngd | 1.275 kg
+--- | ---
+**Harður diskur** | Silicon Power Velox V70
+Gerð | SSD
+Magn minnis | 60 gb
+Tengi | Sata III
+Les hraði | 557 MB/s
+Skrif Hraði | 507 MB/s
+Stærð | 2'5 tommu (100mm x 69.85mm x 9.4mm)
 
 
 ## Dagbókinn
@@ -33,3 +74,31 @@ Næsta og síðasta sem ég gerði þegar ég var að taka tölvunna í sundur v
 Eftir að ég var búinn að taka mynd af örgjörvanum byrjaði ég að láta vélina aftur saman eins og hún var frá upphafi, fyrir utan að láta harðadiskinn í vegna þess að það þurfti að strauja hann eftir tímann. Að láta kassann saman aftur var jafn auðvelt og taka hann í sundur
 
 Í næsta tíma þurfti ég að gera tvo hluti. Sá fyrsti var að láta ssd diskinn aftur inn í tölvunna svo ég gætti straujað hann persónulega. Síðan þurfti ég líkka að láta kælikrem á örgjarvan. Það fór vel og eftir stutta stund fór ég í það að kveikja á tölvunni í fyrsta sinn. Að fyrstu vildi hún ekki kveikja á sér þegar ég ýtti á takkann þannig ég prófaði að láta skrúfjárn á pinnanna sem takkinn tengjist á. Það gerðist ekkert þannig nærsta skrefið mitt var að gá hvort að allt var tengt rétt, allt var tengt rétt þannig nærst fór ég að skoða aflgjafann sjálfan. Rafmagns rofinn var á on hliðinni en þegar ég var að skoða snúrunna sá ég að hún var laus. Ég náði í nýja snúrru og þegar ég létt hana í kveiknaði strax á tölvunni. Það gerðist ekkert sérstakt eftir það og talvan er í fína lagi.
+
+## Myndir
+
+### Öll talvan sett saman
+
+
+
+### Örgjörvin
+
+
+
+### Vinsslu minni
+
+
+
+### Nærmynd af móðurborði og tengjum á móður borði
+
+
+
+### Aflgjafi og tengi þess
+
+
+
+### SSD Diskur
+
+
+
+### Auka myndir
